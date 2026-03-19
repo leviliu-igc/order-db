@@ -1,0 +1,2 @@
+_id,indexes[0].v,indexes[0].key._id,indexes[0].name,indexes[0].ns,uuid
+68ad8d605fede383a905576b,2,1,_id_,admin.system.version,e55405128fd741548a6e9a15b8b8a06e
